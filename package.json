@@ -1,0 +1,23 @@
+{
+  "name": "wordpress-image-optimizer",
+  "version": "1.0.0",
+  "description": "Optimize WordPress upload images for web performance",
+  "main": "optimize.js",
+  "scripts": {
+    "start": "node optimize.js",
+    "optimize": "node optimize.js"
+  },
+  "keywords": [
+    "wordpress",
+    "image",
+    "optimization",
+    "webp",
+    "performance"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "sharp": "^0.33.0",
+    "cli-progress": "^3.12.0"
+  }
+}
